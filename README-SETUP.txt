@@ -1,29 +1,27 @@
-PARTHZRAJ PROFILE README — FIXED FREE VERSION
+PARTHZRAJ PROFILE README — ANIMATED VERSION
 
-This ZIP replaces the paid Gitskins Solar System and Solar About images with
-custom SVG artwork stored inside this repository.
+This package includes two actual animated GIF sections:
+- assets/solar-system.gif — rotating planets, pulsing sun, twinkling stars.
+- assets/solar-about.gif — animated cosmic avatar/orb and twinkling stars.
 
-FILES
+It also includes:
 - README.md
-- assets/solar-system.svg
-- assets/solar-about.svg
 - .github/workflows/snake.yml
+- README-SETUP.txt
 
 INSTALL
-1. Extract this ZIP.
+1. Extract the ZIP.
 2. Open https://github.com/parthzraj/parthzraj
 3. Upload README.md to the repository root.
-4. Upload the assets folder to the repository root.
-5. Upload the .github folder, keeping .github/workflows/snake.yml.
+4. Upload the complete assets folder to the repository root.
+5. Upload the .github folder, preserving .github/workflows/snake.yml.
 6. Commit the changes.
-7. Open the Actions tab and run "Generate Contribution Snake" once.
-8. If the workflow cannot push, go to Settings > Actions > General and enable
-   read and write permissions for GITHUB_TOKEN.
+7. Open Actions and run "Generate Contribution Snake" once.
 
 IMPORTANT
-- The Solar System and About sections no longer call Gitskins.
-- The avatar is loaded from the public GitHub avatar URL supplied for this profile.
-- Project repository links are examples based on the supplied screenshot. Confirm
-  the repository names exist and edit README.md if needed.
-- Other statistics/graph images use third-party public services and may have
-  their own uptime or rate limits.
+- No Gitskins URLs are used in the two animated hero sections.
+- The profile orb is a stylized cosmic illustration, not a photo portrait.
+- Confirm project repository names/links in README.md.
+- GitHub displays GIF images as animations in README when referenced from the
+  repository. If GitHub or a browser reduces motion, playback may be affected.
+- Third-party stats/graph services may have uptime or rate limits.

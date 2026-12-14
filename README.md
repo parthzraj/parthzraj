@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./assets/solar-system.svg" width="100%" alt="Parth Raj's custom solar system of programming languages" />
+  <img src="./assets/solar-system.gif" width="100%" alt="Animated solar system: programming languages orbit Parth Raj" />
 </p>
 
 <p><sub>I am the sun; my languages are the planets and my projects their moons.</sub></p>
 
 <p align="center">
-  <img src="./assets/solar-about.svg" width="100%" alt="About Parth Raj" />
+  <img src="./assets/solar-about.gif" width="100%" alt="Animated cosmic profile card for Parth Raj" />
 </p>
 
 ---
@@ -50,7 +50,6 @@
 ---
 
 <h3>🪐 PLANETS — TECHNOLOGIES</h3>
-
 <p align="center">
   <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parthzraj&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=080D19&amp;title_color=F5C451&amp;text_color=FFFFFF&amp;langs_count=8" alt="Most used languages"/>
 </p>
