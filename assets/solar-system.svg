@@ -1,102 +1,158 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
-<title id="title">Parth Raj Solar System</title>
-<desc id="desc">A dark starfield portfolio illustration with Parth Raj as the central sun and repositories and technologies as orbiting planets.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
 <defs>
-  <radialGradient id="space" cx="50%" cy="45%" r="75%">
-    <stop offset="0" stop-color="#111a36"/>
-    <stop offset="1" stop-color="#050814"/>
-  </radialGradient>
-  <radialGradient id="sun" cx="38%" cy="32%" r="70%">
-    <stop offset="0" stop-color="#fff7c7"/>
-    <stop offset=".38" stop-color="#ffd76a"/>
-    <stop offset=".72" stop-color="#f39b39"/>
-    <stop offset="1" stop-color="#a94e36"/>
-  </radialGradient>
-  <radialGradient id="blue" cx="30%" cy="25%" r="75%">
-    <stop offset="0" stop-color="#b6d9ff"/><stop offset=".55" stop-color="#477bd8"/><stop offset="1" stop-color="#172c68"/>
-  </radialGradient>
-  <radialGradient id="red" cx="30%" cy="25%" r="75%">
-    <stop offset="0" stop-color="#ffd2a6"/><stop offset=".55" stop-color="#e66a4b"/><stop offset="1" stop-color="#762c3e"/>
-  </radialGradient>
-  <radialGradient id="cyan" cx="30%" cy="25%" r="75%">
-    <stop offset="0" stop-color="#c5fff0"/><stop offset=".55" stop-color="#3db9a5"/><stop offset="1" stop-color="#14556b"/>
-  </radialGradient>
-  <radialGradient id="violet" cx="30%" cy="25%" r="75%">
-    <stop offset="0" stop-color="#e8d7ff"/><stop offset=".55" stop-color="#8b72d9"/><stop offset="1" stop-color="#342d75"/>
-  </radialGradient>
-  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
-    <feGaussianBlur stdDeviation="18"/>
-  </filter>
-  <filter id="soft" x="-100%" y="-100%" width="300%" height="300%">
-    <feGaussianBlur stdDeviation="5"/>
-  </filter>
+  <radialGradient id="bg"><stop offset="0" stop-color="#101a35"/><stop offset="1" stop-color="#050812"/></radialGradient>
+  <radialGradient id="sun"><stop offset="0" stop-color="#fff6c7"/><stop offset=".35" stop-color="#ffd166"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="9"/></filter>
+  <style>
+    .small{font:600 12px monospace;letter-spacing:2px;fill:#8b9bb4}
+    .label{font:600 13px Arial,sans-serif;fill:#dbe6ff}
+    .orbit{fill:none;stroke:#34415e;stroke-width:1;stroke-dasharray:3 8;opacity:.65}
+  </style>
 </defs>
-<rect width="1200" height="680" rx="24" fill="url(#space)"/>
-<!-- star field -->
-<g fill="#dce6ff">
-  <circle cx="62" cy="92" r="1.7" opacity=".8"/><circle cx="133" cy="188" r="1.2"/><circle cx="220" cy="75" r="1.4"/>
-  <circle cx="302" cy="145" r="1.1"/><circle cx="395" cy="52" r="1.6"/><circle cx="492" cy="118" r="1.1"/>
-  <circle cx="570" cy="62" r="1.5"/><circle cx="676" cy="102" r="1.2"/><circle cx="772" cy="54" r="1.6"/>
-  <circle cx="871" cy="128" r="1.2"/><circle cx="980" cy="73" r="1.6"/><circle cx="1100" cy="160" r="1.2"/>
-  <circle cx="1140" cy="88" r="1.5"/><circle cx="88" cy="330" r="1.1"/><circle cx="160" cy="520" r="1.5"/>
-  <circle cx="274" cy="590" r="1.2"/><circle cx="390" cy="530" r="1.4"/><circle cx="510" cy="620" r="1.1"/>
-  <circle cx="710" cy="590" r="1.5"/><circle cx="830" cy="540" r="1.1"/><circle cx="1020" cy="600" r="1.5"/>
-  <circle cx="1130" cy="470" r="1.1"/><circle cx="1060" cy="300" r="1.4"/><circle cx="40" cy="440" r="1.3"/>
-</g>
-<g fill="#8296c9" opacity=".55">
-  <circle cx="190" cy="260" r="1"/><circle cx="350" cy="330" r="1"/><circle cx="455" cy="230" r="1"/>
-  <circle cx="760" cy="250" r="1"/><circle cx="920" cy="350" r="1"/><circle cx="1040" cy="220" r="1"/>
-  <circle cx="610" cy="500" r="1"/><circle cx="940" cy="520" r="1"/>
-</g>
-<text x="54" y="55" fill="#f3d77b" font-family="monospace" font-size="17" letter-spacing="3">SOLAR SYSTEM  /  @PARTHZRAJ</text>
-<text x="1145" y="55" text-anchor="end" fill="#7887ad" font-family="monospace" font-size="12">PERSONAL UNIVERSE · 2026</text>
-<!-- orbit rings -->
-<g fill="none" stroke="#6475a7" stroke-width="1.4" opacity=".42">
-  <ellipse cx="600" cy="355" rx="190" ry="105" transform="rotate(-14 600 355)"/>
-  <ellipse cx="600" cy="355" rx="310" ry="170" transform="rotate(13 600 355)"/>
-  <ellipse cx="600" cy="355" rx="435" ry="240" transform="rotate(-9 600 355)"/>
-  <ellipse cx="600" cy="355" rx="535" ry="295" transform="rotate(7 600 355)"/>
-</g>
-<!-- central glow + sun -->
-<circle cx="600" cy="355" r="92" fill="#f5b94f" opacity=".22" filter="url(#glow)"/>
-<circle cx="600" cy="355" r="61" fill="#f6c55e" opacity=".18" filter="url(#soft)"/>
-<circle cx="600" cy="355" r="43" fill="url(#sun)" stroke="#fff0b1" stroke-width="3"/>
-<circle cx="600" cy="355" r="34" fill="none" stroke="#fff8dc" stroke-width="1.2" opacity=".7"/>
-<text x="600" y="363" text-anchor="middle" fill="#20223b" font-family="monospace" font-size="22" font-weight="bold">PR</text>
-<text x="600" y="424" text-anchor="middle" fill="#f8e8bd" font-family="monospace" font-size="14" letter-spacing="2">PARTH RAJ</text>
-<text x="600" y="445" text-anchor="middle" fill="#9da9c9" font-family="monospace" font-size="10" letter-spacing="1.5">THE DEVELOPER</text>
-<!-- orbiting repository planets -->
-<g>
-  <circle cx="300" cy="238" r="22" fill="#e3a44c" opacity=".15" filter="url(#soft)"/>
-  <circle cx="300" cy="238" r="13" fill="url(#red)" stroke="#ffd2a6" stroke-width="1"/>
-  <text x="300" y="242" text-anchor="middle" fill="#fff" font-family="monospace" font-size="9" font-weight="bold">J</text>
-  <text x="300" y="270" text-anchor="middle" fill="#f1dca5" font-family="monospace" font-size="13">Advance-Java-Class</text>
+<rect width="1200" height="420" rx="18" fill="url(#bg)"/>
+<circle cx="603" cy="52" r="0.7" fill="#dbeafe" opacity="0.61"/>
+<circle cx="877" cy="204" r="1.2" fill="#dbeafe" opacity="0.33"/>
+<circle cx="403" cy="146" r="1.6" fill="#dbeafe" opacity="0.26"/>
+<circle cx="941" cy="22" r="0.7" fill="#dbeafe" opacity="0.30"/>
+<circle cx="1030" cy="225" r="0.7" fill="#dbeafe" opacity="0.56"/>
+<circle cx="893" cy="193" r="0.7" fill="#dbeafe" opacity="0.37"/>
+<circle cx="82" cy="311" r="1.2" fill="#dbeafe" opacity="0.64"/>
+<circle cx="452" cy="386" r="1.2" fill="#dbeafe" opacity="0.59"/>
+<circle cx="765" cy="302" r="1.2" fill="#dbeafe" opacity="0.65"/>
+<circle cx="653" cy="303" r="0.7" fill="#dbeafe" opacity="0.74"/>
+<circle cx="373" cy="377" r="1.6" fill="#dbeafe" opacity="0.60"/>
+<circle cx="926" cy="355" r="1" fill="#dbeafe" opacity="0.36"/>
+<circle cx="375" cy="283" r="1.2" fill="#dbeafe" opacity="0.65"/>
+<circle cx="1075" cy="110" r="0.7" fill="#dbeafe" opacity="0.30"/>
+<circle cx="882" cy="29" r="1.2" fill="#dbeafe" opacity="0.81"/>
+<circle cx="584" cy="312" r="1.2" fill="#dbeafe" opacity="0.32"/>
+<circle cx="600" cy="287" r="1.2" fill="#dbeafe" opacity="0.79"/>
+<circle cx="941" cy="291" r="1" fill="#dbeafe" opacity="0.41"/>
+<circle cx="229" cy="327" r="0.7" fill="#dbeafe" opacity="0.67"/>
+<circle cx="1019" cy="131" r="1.2" fill="#dbeafe" opacity="0.58"/>
+<circle cx="215" cy="206" r="1" fill="#dbeafe" opacity="0.52"/>
+<circle cx="79" cy="38" r="1.6" fill="#dbeafe" opacity="0.49"/>
+<circle cx="342" cy="125" r="0.7" fill="#dbeafe" opacity="0.83"/>
+<circle cx="126" cy="285" r="1.6" fill="#dbeafe" opacity="0.70"/>
+<circle cx="718" cy="18" r="1.6" fill="#dbeafe" opacity="0.54"/>
+<circle cx="85" cy="48" r="1.2" fill="#dbeafe" opacity="0.53"/>
+<circle cx="412" cy="245" r="1.2" fill="#dbeafe" opacity="0.38"/>
+<circle cx="221" cy="294" r="1" fill="#dbeafe" opacity="0.66"/>
+<circle cx="1152" cy="132" r="1.2" fill="#dbeafe" opacity="0.31"/>
+<circle cx="347" cy="16" r="1.6" fill="#dbeafe" opacity="0.71"/>
+<circle cx="858" cy="94" r="1.6" fill="#dbeafe" opacity="0.29"/>
+<circle cx="498" cy="289" r="1.2" fill="#dbeafe" opacity="0.51"/>
+<circle cx="622" cy="295" r="0.7" fill="#dbeafe" opacity="0.75"/>
+<circle cx="232" cy="22" r="1" fill="#dbeafe" opacity="0.45"/>
+<circle cx="1155" cy="383" r="1.6" fill="#dbeafe" opacity="0.40"/>
+<circle cx="170" cy="182" r="0.7" fill="#dbeafe" opacity="0.39"/>
+<circle cx="1158" cy="251" r="1.6" fill="#dbeafe" opacity="0.84"/>
+<circle cx="567" cy="12" r="1.2" fill="#dbeafe" opacity="0.48"/>
+<circle cx="300" cy="215" r="1" fill="#dbeafe" opacity="0.73"/>
+<circle cx="71" cy="98" r="1.6" fill="#dbeafe" opacity="0.70"/>
+<circle cx="177" cy="225" r="1.2" fill="#dbeafe" opacity="0.54"/>
+<circle cx="1114" cy="378" r="1" fill="#dbeafe" opacity="0.57"/>
+<circle cx="619" cy="145" r="0.7" fill="#dbeafe" opacity="0.39"/>
+<circle cx="137" cy="264" r="1.6" fill="#dbeafe" opacity="0.72"/>
+<circle cx="945" cy="319" r="1.6" fill="#dbeafe" opacity="0.42"/>
+<circle cx="664" cy="218" r="1.2" fill="#dbeafe" opacity="0.73"/>
+<circle cx="570" cy="184" r="1" fill="#dbeafe" opacity="0.48"/>
+<circle cx="869" cy="351" r="1.6" fill="#dbeafe" opacity="0.70"/>
+<circle cx="533" cy="285" r="1.2" fill="#dbeafe" opacity="0.66"/>
+<circle cx="796" cy="121" r="1.2" fill="#dbeafe" opacity="0.84"/>
+<circle cx="309" cy="267" r="1.2" fill="#dbeafe" opacity="0.32"/>
+<circle cx="957" cy="71" r="1.2" fill="#dbeafe" opacity="0.59"/>
+<circle cx="915" cy="13" r="0.7" fill="#dbeafe" opacity="0.41"/>
+<circle cx="237" cy="136" r="1.6" fill="#dbeafe" opacity="0.28"/>
+<circle cx="173" cy="151" r="1" fill="#dbeafe" opacity="0.47"/>
+<circle cx="310" cy="328" r="0.7" fill="#dbeafe" opacity="0.36"/>
+<circle cx="1052" cy="212" r="1.2" fill="#dbeafe" opacity="0.43"/>
+<circle cx="170" cy="329" r="1" fill="#dbeafe" opacity="0.27"/>
+<circle cx="256" cy="103" r="0.7" fill="#dbeafe" opacity="0.33"/>
+<circle cx="294" cy="384" r="1.2" fill="#dbeafe" opacity="0.53"/>
+<circle cx="614" cy="301" r="0.7" fill="#dbeafe" opacity="0.74"/>
+<circle cx="219" cy="177" r="0.7" fill="#dbeafe" opacity="0.33"/>
+<circle cx="199" cy="91" r="1" fill="#dbeafe" opacity="0.37"/>
+<circle cx="883" cy="172" r="1" fill="#dbeafe" opacity="0.57"/>
+<circle cx="903" cy="349" r="1.2" fill="#dbeafe" opacity="0.57"/>
+<circle cx="459" cy="297" r="1.2" fill="#dbeafe" opacity="0.52"/>
+<circle cx="274" cy="192" r="1.6" fill="#dbeafe" opacity="0.84"/>
+<circle cx="645" cy="30" r="1.6" fill="#dbeafe" opacity="0.49"/>
+<circle cx="440" cy="343" r="1" fill="#dbeafe" opacity="0.38"/>
+<circle cx="843" cy="226" r="0.7" fill="#dbeafe" opacity="0.27"/>
+<circle cx="885" cy="251" r="1" fill="#dbeafe" opacity="0.60"/>
+<circle cx="858" cy="197" r="1" fill="#dbeafe" opacity="0.82"/>
+<circle cx="81" cy="353" r="1.2" fill="#dbeafe" opacity="0.52"/>
+<circle cx="364" cy="214" r="1.2" fill="#dbeafe" opacity="0.60"/>
+<circle cx="43" cy="284" r="1.6" fill="#dbeafe" opacity="0.74"/>
+<circle cx="382" cy="235" r="1" fill="#dbeafe" opacity="0.65"/>
+<circle cx="891" cy="42" r="1.6" fill="#dbeafe" opacity="0.75"/>
+<circle cx="811" cy="336" r="1.6" fill="#dbeafe" opacity="0.40"/>
+<circle cx="79" cy="225" r="1.6" fill="#dbeafe" opacity="0.46"/>
+<circle cx="568" cy="378" r="1" fill="#dbeafe" opacity="0.34"/>
+<circle cx="140" cy="311" r="1.6" fill="#dbeafe" opacity="0.58"/>
+<circle cx="258" cy="44" r="1.6" fill="#dbeafe" opacity="0.53"/>
+<circle cx="308" cy="338" r="1.2" fill="#dbeafe" opacity="0.32"/>
+<circle cx="46" cy="276" r="1" fill="#dbeafe" opacity="0.57"/>
+<circle cx="414" cy="187" r="1.2" fill="#dbeafe" opacity="0.41"/>
+<circle cx="592" cy="230" r="1.6" fill="#dbeafe" opacity="0.80"/>
+<circle cx="1119" cy="161" r="1.2" fill="#dbeafe" opacity="0.83"/>
+<circle cx="55" cy="122" r="1" fill="#dbeafe" opacity="0.29"/>
+<circle cx="296" cy="351" r="0.7" fill="#dbeafe" opacity="0.67"/>
+<circle cx="645" cy="138" r="0.7" fill="#dbeafe" opacity="0.82"/>
+<circle cx="172" cy="51" r="0.7" fill="#dbeafe" opacity="0.68"/>
+<circle cx="82" cy="271" r="1.2" fill="#dbeafe" opacity="0.41"/>
+<circle cx="1183" cy="225" r="0.7" fill="#dbeafe" opacity="0.78"/>
+<circle cx="414" cy="386" r="0.7" fill="#dbeafe" opacity="0.64"/>
+<circle cx="279" cy="100" r="1" fill="#dbeafe" opacity="0.54"/>
+<text x="42" y="38" class="small">SOLAR SYSTEM · @PARTHZRAJ</text>
+<g transform="translate(600 220)">
+  <ellipse class="orbit" rx="105" ry="37"/>
+  <ellipse class="orbit" rx="190" ry="67"/>
+  <ellipse class="orbit" rx="280" ry="98"/>
+  <ellipse class="orbit" rx="390" ry="136"/>
+  <ellipse class="orbit" rx="500" ry="174"/>
+  <circle r="82" fill="#fbbf24" opacity=".22" filter="url(#glow)"/>
+  <circle r="49" fill="url(#sun)"/>
+  <circle r="25" fill="#ffe9a6"/>
+  <circle r="17" fill="#f59e0b"/>
+  <text x="0" y="5" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="#38250a">YOU</text>
 
-  <circle cx="875" cy="205" r="23" fill="#4b8fe8" opacity=".16" filter="url(#soft)"/>
-  <circle cx="875" cy="205" r="14" fill="url(#blue)" stroke="#b8d8ff" stroke-width="1"/>
-  <text x="875" y="209" text-anchor="middle" fill="#fff" font-family="monospace" font-size="9" font-weight="bold">Py</text>
-  <text x="875" y="237" text-anchor="middle" fill="#c9d9ff" font-family="monospace" font-size="13">DSAproject</text>
-
-  <circle cx="220" cy="430" r="21" fill="#a5b2c6" opacity=".15" filter="url(#soft)"/>
-  <circle cx="220" cy="430" r="13" fill="#aab4c5" stroke="#e4e9f2" stroke-width="1"/>
-  <text x="220" y="434" text-anchor="middle" fill="#252b3d" font-family="monospace" font-size="10" font-weight="bold">M</text>
-  <text x="220" y="460" text-anchor="middle" fill="#d1d8e8" font-family="monospace" font-size="13">Management</text>
-
-  <circle cx="1000" cy="445" r="22" fill="#478ee2" opacity=".18" filter="url(#soft)"/>
-  <circle cx="1000" cy="445" r="14" fill="url(#blue)" stroke="#b8d8ff" stroke-width="1"/>
-  <text x="1000" y="449" text-anchor="middle" fill="#fff" font-family="monospace" font-size="9" font-weight="bold">TS</text>
-  <text x="1000" y="475" text-anchor="middle" fill="#c9d9ff" font-family="monospace" font-size="13">JanSevak</text>
+  <g>
+    <circle cx="105" cy="0" r="10" fill="#60a5fa"/>
+    <circle cx="105" cy="0" r="4" fill="#bfdbfe"/>
+    <text x="105" y="25" text-anchor="middle" class="label">Java</text>
+  </g>
+  <g>
+    <circle cx="-190" cy="0" r="13" fill="#3776ab"/>
+    <text x="-190" y="4" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="white">Py</text>
+    <text x="-190" y="29" text-anchor="middle" class="label">Python</text>
+  </g>
+  <g>
+    <circle cx="0" cy="-98" r="11" fill="#f1e05a"/>
+    <text x="0" y="-94" text-anchor="middle" font-family="Arial" font-size="9" font-weight="bold" fill="#172033">JS</text>
+    <text x="0" y="-119" text-anchor="middle" class="label">JavaScript</text>
+  </g>
+  <g>
+    <circle cx="280" cy="0" r="12" fill="#e34c26"/>
+    <text x="280" y="4" text-anchor="middle" font-family="Arial" font-size="9" font-weight="bold" fill="white">HTML</text>
+    <text x="280" y="27" text-anchor="middle" class="label">HTML</text>
+  </g>
+  <g>
+    <circle cx="-390" cy="0" r="11" fill="#3178c6"/>
+    <text x="-390" y="4" text-anchor="middle" font-family="Arial" font-size="9" font-weight="bold" fill="white">TS</text>
+    <text x="-390" y="26" text-anchor="middle" class="label">TypeScript</text>
+  </g>
+  <g>
+    <circle cx="0" cy="136" r="10" fill="#f1e05a"/>
+    <text x="0" y="140" text-anchor="middle" font-family="Arial" font-size="9" font-weight="bold" fill="#172033">C</text>
+    <text x="0" y="162" text-anchor="middle" class="label">C / C++</text>
+  </g>
 </g>
-<!-- technology moons -->
-<g>
-  <circle cx="460" cy="180" r="11" fill="url(#cyan)" stroke="#b7fff0" stroke-width="1"/>
-  <text x="460" y="207" text-anchor="middle" fill="#9ce8dc" font-family="monospace" font-size="12">C / C++</text>
-  <circle cx="740" cy="525" r="12" fill="url(#violet)" stroke="#d8caff" stroke-width="1"/>
-  <text x="740" y="552" text-anchor="middle" fill="#cfc0ff" font-family="monospace" font-size="12">Python</text>
-  <circle cx="780" cy="305" r="10" fill="#e8bd50" stroke="#ffedab" stroke-width="1"/>
-  <text x="780" y="330" text-anchor="middle" fill="#f6dda0" font-family="monospace" font-size="12">Java</text>
+<g transform="translate(42 386)">
+  <text class="small">LANGUAGES ARE PLANETS</text>
 </g>
-<path d="M55 625 H1145" stroke="#273452" stroke-width="1"/>
-<text x="55" y="651" fill="#7180a6" font-family="monospace" font-size="12">LEARN · BUILD · EXPLORE</text>
-<text x="1145" y="651" text-anchor="end" fill="#7180a6" font-family="monospace" font-size="12">CURIOSITY IS GRAVITY</text>
+<g transform="translate(1158 386)">
+  <text class="small" text-anchor="end">PROJECTS ARE MOONS · PUSHES ARE COMETS</text>
+</g>
 </svg>
