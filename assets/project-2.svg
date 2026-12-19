@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="156" viewBox="0 0 420 156" fill="none">
+  <defs>
+    <linearGradient id="cardBg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06080C" />
+      <stop offset="100%" stop-color="#0E1520" />
+    </linearGradient>
+    <linearGradient id="topShimmer2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06080C" stop-opacity="0" />
+      <stop offset="50%" stop-color="#4E81B5" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#06080C" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .rank { font: 700 11px 'JetBrains Mono', Consolas, monospace; fill: #84AFD9; }
+      .title { font: 700 17px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #E4ECF4; }
+      .desc { font: 400 12.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #8B9BB0; }
+      .stat { font: 500 11.5px 'JetBrains Mono', Consolas, monospace; fill: #8B9BB0; }
+      .commits { font: 700 11.5px 'JetBrains Mono', Consolas, monospace; fill: #84AFD9; }
+    </style>
+  </defs>
+
+  <rect width="420" height="156" rx="12" fill="url(#cardBg2)" stroke="#172233" stroke-width="1.2" />
+
+  <!-- Subtle animated top border highlight -->
+  <rect x="0" y="0" width="140" height="2" fill="url(#topShimmer2)">
+    <animate attributeName="x" values="-140;420" dur="4.8s" begin="0.90s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Rank pill -->
+  <rect x="20" y="18" width="38" height="20" rx="5" fill="#1B3450" stroke="#27415E" stroke-width="0.8" />
+  <text x="39" y="32" text-anchor="middle" class="rank">#3</text>
+
+  <!-- Commit badge on right -->
+  <rect x="278" y="18" width="122" height="22" rx="6" fill="#0A0E14" stroke="#27415E" stroke-width="0.9" />
+  <circle cx="292" cy="29" r="3.5" fill="#4E81B5">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" begin="0.90s" repeatCount="indefinite" />
+  </circle>
+  <text x="303" y="33" class="commits">59 commits</text>
+
+  <!-- Repo Title -->
+  <text x="20" y="64" class="title">JanSevak</text>
+
+  <!-- Description -->
+  <text x="20" y="88" class="desc">PrajaPulse — AI-powered civic engagement</text>
+  <text x="20" y="106" class="desc">platform connecting citizens, NGOs, and...</text>
+
+  <!-- Footer metadata -->
+  <line x1="20" y1="122" x2="400" y2="122" stroke="#172233" stroke-width="0.8" />
+  <circle cx="26" cy="138" r="4.5" fill="#5B8EC0" />
+  <text x="38" y="142" class="stat">TypeScript</text>
+
+  <text x="400" y="142" text-anchor="end" class="stat">★ 0</text>
+</svg>

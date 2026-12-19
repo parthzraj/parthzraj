@@ -1,0 +1,20 @@
+{
+  "username": "parthzraj",
+  "repos": [
+    {"name": "learn-python", "commits": 82, "language": "Python", "stargazers_count": 0, "description": "Python learning & practice repository"},
+    {"name": "Assembly-Language-Programming", "commits": 60, "language": "Assembly", "stargazers_count": 0, "description": "Assembly language programs and coursework"},
+    {"name": "JanSevak", "commits": 59, "language": "TypeScript", "stargazers_count": 0, "description": "PrajaPulse — AI-powered civic engagement platform connecting citizens, NGOs, and government"},
+    {"name": "PPS-Lab", "commits": 39, "language": "Python", "stargazers_count": 0, "description": "Programming for Problem Solving lab exercises"},
+    {"name": "DSA-Lab", "commits": 37, "language": "Python", "stargazers_count": 0, "description": "Data Structures & Algorithms lab implementations"},
+    {"name": "Management", "commits": 15, "language": null, "stargazers_count": 0, "description": "Notes of Management"},
+    {"name": "MATLAB", "commits": 5, "language": "MATLAB", "stargazers_count": 0, "description": "MATLAB scripts and numerical computing"},
+    {"name": "Advance-Java-Class", "commits": 4, "language": "Java", "stargazers_count": 0, "description": "Codebase of the Advance Java class"},
+    {"name": "DSAproject", "commits": 4, "language": "Python", "stargazers_count": 0, "description": "Data Structures and Algorithms project"},
+    {"name": "Image-to-pdf", "commits": 4, "language": "Python", "stargazers_count": 0, "description": "Convert images to PDF utility"},
+    {"name": "Lumora", "commits": 4, "language": "TypeScript", "stargazers_count": 0, "description": "TypeScript web application"},
+    {"name": "PDF-Image-Extractor", "commits": 4, "language": "Python", "stargazers_count": 0, "description": "Extract images from PDF documents"},
+    {"name": "Song-Player", "commits": 3, "language": "Python", "stargazers_count": 0, "description": "Python audio and song player"},
+    {"name": "IT-workshop-Project", "commits": 2, "language": "MATLAB", "stargazers_count": 0, "description": "IT Workshop project"}
+  ]
+}
+

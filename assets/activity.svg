@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="150" viewBox="0 0 860 150" fill="none">
+  <defs>
+    <linearGradient id="sparkFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4E81B5" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#06080C" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .heading { font: 600 13px 'JetBrains Mono', Consolas, monospace; fill: #84AFD9; letter-spacing: 1px; }
+      .label { font: 400 12px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #8B9BB0; }
+      .val { font: 700 20px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #E4ECF4; }
+      .sub { font: 500 11.5px 'JetBrains Mono', Consolas, monospace; fill: #596B82; }
+    </style>
+  </defs>
+  <rect width="860" height="150" rx="12" fill="#0A0E14" stroke="#172233" stroke-width="1.2" />
+
+  <text x="36" y="36" class="heading">PUBLIC COMMIT PULSE (14D)</text>
+  <text x="36" y="68" class="label">Most Active Public Repo</text>
+  <text x="36" y="94" class="val">learn-python</text>
+  <text x="36" y="118" class="sub">82 commits · 322 total public commits</text>
+
+  <!-- Sparkline -->
+  <line x1="360" y1="118" x2="820" y2="118" stroke="#172233" stroke-width="1" />
+  <polygon points="360,118 360.0,97.8 395.4,90.7 430.8,97.8 466.2,76.4 501.5,83.6 536.9,62.2 572.3,76.4 607.7,69.3 643.1,55.1 678.5,76.4 713.8,62.2 749.2,48.0 784.6,69.3 820.0,55.1 820.0,118" fill="url(#sparkFill)" />
+  <polyline points="360.0,97.8 395.4,90.7 430.8,97.8 466.2,76.4 501.5,83.6 536.9,62.2 572.3,76.4 607.7,69.3 643.1,55.1 678.5,76.4 713.8,62.2 749.2,48.0 784.6,69.3 820.0,55.1" fill="none" stroke="#4E81B5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="360.0" cy="97.8" r="2.8" fill="#84AFD9" opacity="0.85"><animate attributeName="r" values="2.2;3.6;2.2" dur="2.6s" begin="0.00s" repeatCount="indefinite" /></circle><circle cx="395.4" cy="90.7" r="2.8" fill="#84AFD9" opacity="0.85"><animate attributeName="r" values="2.2;3.6;2.2" dur="2.6s" begin="0.15s" repeatCount="indefinite" /></circle><circle cx="430.8" cy="97.8" r="2.8" fill="#84AFD9" opacity="0.85"><animate attributeName="r" values="2.2;3.6;2.2" dur="2.6s" begin="0.30s" repeatCount="indefinite" /></circle><circle cx="466.2" cy="76.4" r="2.8" fill="#84AFD9" opacity="0.85"><animate attributeName="r" values="2.2;3.6;2.2" dur="2.6s" begin="0.45s" repeatCount="indefinite" /></circle><circle cx="501.5" cy="83.6" r="2.8" fill="#84AFD9" opacity="0.85"><animate attributeName="r" values="2.2;3.6;2.2" dur="2.6s" begin="0.60s" repeatCount="indefinite" /></circle><circle cx="536.9" cy="62.2" r="2.8" fill="#84AFD9" opacity="0.85"><animate attributeName="r" values="2.2;3.6;2.2" dur="2.6s" begin="0.75s" repeatCount="indefinite" /></circle><circle cx="572.3" cy="76.4" r="2.8" fill="#84AFD9" opacity="0.85"><animate attributeName="r" values="2.2;3.6;2.2" dur="2.6s" begin="0.90s" repeatCount="indefinite" /></circle><circle cx="607.7" cy="69.3" r="2.8" fill="#84AFD9" opacity="0.85"><animate attributeName="r" values="2.2;3.6;2.2" dur="2.6s" begin="1.05s" repeatCount="indefinite" /></circle><circle cx="643.1" cy="55.1" r="2.8" fill="#84AFD9" opacity="0.85"><animate attributeName="r" values="2.2;3.6;2.2" dur="2.6s" begin="1.20s" repeatCount="indefinite" /></circle><circle cx="678.5" cy="76.4" r="2.8" fill="#84AFD9" opacity="0.85"><animate attributeName="r" values="2.2;3.6;2.2" dur="2.6s" begin="1.35s" repeatCount="indefinite" /></circle><circle cx="713.8" cy="62.2" r="2.8" fill="#84AFD9" opacity="0.85"><animate attributeName="r" values="2.2;3.6;2.2" dur="2.6s" begin="1.50s" repeatCount="indefinite" /></circle><circle cx="749.2" cy="48.0" r="2.8" fill="#84AFD9" opacity="0.85"><animate attributeName="r" values="2.2;3.6;2.2" dur="2.6s" begin="1.65s" repeatCount="indefinite" /></circle><circle cx="784.6" cy="69.3" r="2.8" fill="#84AFD9" opacity="0.85"><animate attributeName="r" values="2.2;3.6;2.2" dur="2.6s" begin="1.80s" repeatCount="indefinite" /></circle><circle cx="820.0" cy="55.1" r="2.8" fill="#84AFD9" opacity="0.85"><animate attributeName="r" values="2.2;3.6;2.2" dur="2.6s" begin="1.95s" repeatCount="indefinite" /></circle>
+</svg>

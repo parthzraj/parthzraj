@@ -1,28 +1,35 @@
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=parthzraj&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-tank?username=parthzraj&mode=dark&v=2026-11-11" width="100%" alt="Parth Raj's repositories as an aquarium" />
-</picture>
+<div align="center">
 
-<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
+<img src="assets/hero.svg" width="100%" alt="Parth Raj — Dev &amp; Cybersecurity" />
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=parthzraj&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-about?username=parthzraj&mode=dark&v=2026-11-11" width="100%" alt="About Parth Raj: Dev &amp;amp; Cybersecurity · Building tech, breaking limits · Exploring AI, IoT, and the stars" />
-</picture>
+<br />
 
-<a href="https://github.com/parthzraj/Advance-Java-Class"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=parthzraj&i=0&r=Advance-Java-Class&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=parthzraj&i=0&r=Advance-Java-Class&mode=dark&v=2026-11-11" width="49%" alt="Advance-Java-Class: Codebase of the Advance java " /></picture></a> <a href="https://github.com/parthzraj/DSAproject"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=parthzraj&i=1&r=DSAproject&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=parthzraj&i=1&r=DSAproject&mode=dark&v=2026-11-11" width="49%" alt="DSAproject: " /></picture></a>
-<a href="https://github.com/parthzraj/Management"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=parthzraj&i=2&r=Management&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=parthzraj&i=2&r=Management&mode=dark&v=2026-11-11" width="49%" alt="Management: Notes of Management" /></picture></a> <a href="https://github.com/parthzraj/JanSevak"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=parthzraj&i=3&r=JanSevak&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=parthzraj&i=3&r=JanSevak&mode=dark&v=2026-11-11" width="49%" alt="JanSevak: PrajaPulse is an AI-powered civic engagement platform connecting citizens, NGOs, and government to resolve local issues. With smart reporting, community rewards, predictive analytics, NGO collaboration, and accountability tracking, it transforms civic participation into measurable impact." /></picture></a>
+<img src="assets/terminal.gif" width="88%" alt="Animated terminal status" />
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=parthzraj&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-stack?username=parthzraj&mode=dark&v=2026-11-11" width="100%" alt="Languages: Python, HTML, Cython, C, TypeScript, Java" />
-</picture>
+<br />
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=parthzraj&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-log?username=parthzraj&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+<img src="assets/cyber-wave.gif" width="100%" alt="Animated subtle blue wave divider" />
 
-<a href="https://github.com/parthzraj">GitHub</a>
+### Top Projects by Public Commits
+<sub>Automatically ranked by public commit count · Updates via GitHub Actions</sub>
 
-<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+<br />
+
+<a href="https://github.com/parthzraj/learn-python"><img src="assets/project-0.svg" width="49%" alt="learn-python (82 public commits): Python learning & practice repository" /></a> <a href="https://github.com/parthzraj/Assembly-Language-Programming"><img src="assets/project-1.svg" width="49%" alt="Assembly-Language-Programming (60 public commits): Assembly language programs and coursework" /></a>
+<a href="https://github.com/parthzraj/JanSevak"><img src="assets/project-2.svg" width="49%" alt="JanSevak (59 public commits): PrajaPulse — AI-powered civic engagement platform connecting citizens, NGOs, and government" /></a> <a href="https://github.com/parthzraj/PPS-Lab"><img src="assets/project-3.svg" width="49%" alt="PPS-Lab (39 public commits): Programming for Problem Solving lab exercises" /></a>
+
+<br />
+
+<img src="assets/stack.svg" width="100%" alt="Tech Stack &amp; Language Distribution" />
+
+<br />
+
+<img src="assets/activity.svg" width="100%" alt="Public Commit Pulse" />
+
+<br />
+
+<img src="assets/pulse-footer.gif" width="75%" alt="Animated footer pulse" />
+
+<sub><a href="https://github.com/parthzraj">GitHub</a> · Subtle Blue &amp; Black Edition · Auto-synced with public commits</sub>
+
+</div>
