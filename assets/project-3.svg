@@ -40,7 +40,7 @@
   <text x="20" y="64" class="title">PPS-Lab</text>
 
   <!-- Description -->
-  <text x="20" y="88" class="desc">Programming for Problem Solving lab exercises</text>
+  <text x="20" y="88" class="desc">PPS-Lab Questions</text>
   <text x="20" y="106" class="desc"></text>
 
   <!-- Footer metadata -->

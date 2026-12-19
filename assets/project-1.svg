@@ -40,13 +40,13 @@
   <text x="20" y="64" class="title">Assembly-Language-Programming</text>
 
   <!-- Description -->
-  <text x="20" y="88" class="desc">Assembly language programs and coursework</text>
-  <text x="20" y="106" class="desc"></text>
+  <text x="20" y="88" class="desc">A collection of 8085 Assembly Language programs</text>
+  <text x="20" y="106" class="desc">covering fundamental concepts, instructions,...</text>
 
   <!-- Footer metadata -->
   <line x1="20" y1="122" x2="400" y2="122" stroke="#172233" stroke-width="0.8" />
-  <circle cx="26" cy="138" r="4.5" fill="#355B82" />
-  <text x="38" y="142" class="stat">Assembly</text>
+  <circle cx="26" cy="138" r="4.5" fill="#4E81B5" />
+  <text x="38" y="142" class="stat">Code</text>
 
   <text x="400" y="142" text-anchor="end" class="stat">★ 0</text>
 </svg>
