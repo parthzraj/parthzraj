@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="230" viewBox="0 0 800 230" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<defs>
+  <pattern id="grids" width="36" height="36" patternUnits="userSpaceOnUse">
+    <path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="gbs"><stop offset="0" stop-color="#2f6bd6" stop-opacity=".28"/><stop offset="1" stop-color="#2f6bd6" stop-opacity="0"/></radialGradient>
+  <radialGradient id="ggs"><stop offset="0" stop-color="#1f9d55" stop-opacity=".18"/><stop offset="1" stop-color="#1f9d55" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gps"><stop offset="0" stop-color="#8b3fd1" stop-opacity=".22"/><stop offset="1" stop-color="#8b3fd1" stop-opacity="0"/></radialGradient>
+  <clipPath id="clips"><rect x="1" y="1" width="798" height="228" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clips)">
+  <rect width="800" height="230" fill="#0b0f14"/>
+  <circle cx="120" cy="0" r="207" fill="url(#gbs)"/>
+       <circle cx="680" cy="126.50000000000001" r="184" fill="url(#ggs)"/>
+       <circle cx="480" cy="230" r="161" fill="url(#gps)"/>
+  <rect width="800" height="230" fill="url(#grids)"/>
+</g>
+<rect x="1" y="1" width="798" height="228" rx="18" fill="none" stroke="#2b5a9c" stroke-opacity=".7" stroke-width="1.5"/>
+
+  <text x="40" y="48" font-size="28" font-weight="800" fill="#e8eef7">Profile Signal</text>
+  <text x="40" y="70" font-size="13" font-weight="600" fill="#8a96a8">Live GitHub stats · refreshed daily</text><g transform="translate(36,92)">
+      <rect width="170" height="110" rx="14" fill="#0f151c" fill-opacity=".7" stroke="#5aa9ff" stroke-opacity=".55"/>
+      <text x="18" y="30" font-size="12" font-weight="700" fill="#8a96a8" letter-spacing="1">STARS</text>
+      <text x="18" y="70" font-size="38" font-weight="800" fill="#5aa9ff">0</text>
+      <rect x="18" y="86" width="134" height="7" rx="3.5" fill="#1b222b"/>
+      <rect x="18" y="86" width="6.7" height="7" rx="3.5" fill="#5aa9ff"/></g><g transform="translate(220,92)">
+      <rect width="170" height="110" rx="14" fill="#0f151c" fill-opacity=".7" stroke="#22d3ee" stroke-opacity=".55"/>
+      <text x="18" y="30" font-size="12" font-weight="700" fill="#8a96a8" letter-spacing="1">CONTRIBUTIONS</text>
+      <text x="18" y="70" font-size="38" font-weight="800" fill="#22d3ee">703</text>
+      <rect x="18" y="86" width="134" height="7" rx="3.5" fill="#1b222b"/>
+      <rect x="18" y="86" width="94.202" height="7" rx="3.5" fill="#22d3ee"/></g><g transform="translate(404,92)">
+      <rect width="170" height="110" rx="14" fill="#0f151c" fill-opacity=".7" stroke="#a76bff" stroke-opacity=".55"/>
+      <text x="18" y="30" font-size="12" font-weight="700" fill="#8a96a8" letter-spacing="1">REPOS</text>
+      <text x="18" y="70" font-size="38" font-weight="800" fill="#a76bff">undefined</text>
+      <rect x="18" y="86" width="134" height="7" rx="3.5" fill="#1b222b"/>
+      <rect x="18" y="86" width="NaN" height="7" rx="3.5" fill="#a76bff"/></g><g transform="translate(588,92)">
+      <rect width="170" height="110" rx="14" fill="#0f151c" fill-opacity=".7" stroke="#34d058" stroke-opacity=".55"/>
+      <text x="18" y="30" font-size="12" font-weight="700" fill="#8a96a8" letter-spacing="1">FOLLOWERS</text>
+      <text x="18" y="70" font-size="38" font-weight="800" fill="#34d058">undefined</text>
+      <rect x="18" y="86" width="134" height="7" rx="3.5" fill="#1b222b"/>
+      <rect x="18" y="86" width="NaN" height="7" rx="3.5" fill="#34d058"/></g>
+</svg>

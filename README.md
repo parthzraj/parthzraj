@@ -1,91 +1,29 @@
-<p align="center">
-  <img src="./assets/solar-system.gif" width="100%" alt="Animated solar system: programming languages orbit Parth Raj" />
-</p>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"/><img src="assets/banner-dark.svg" width="100%" alt="Parth Raj: Dev & Cybersecurity"/></picture>
 
-<p><sub>I am the sun; my languages are the planets and my projects their moons.</sub></p>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/signal-light.svg"/><img src="assets/signal-dark.svg" width="100%" alt="Profile Signal: stars, contributions, repos, followers"/></picture>
 
-<p align="center">
-  <img src="./assets/solar-about.gif" width="100%" alt="Animated cosmic profile card for Parth Raj" />
-</p>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=parthzraj"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=parthzraj&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F224256923%3Fu%3D62973381697bbd9563bb945b67216840e6f075af%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=parthzraj&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F224256923%3Fu%3D62973381697bbd9563bb945b67216840e6f075af%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Parth Raj's projects" />
+</picture></a>
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=parthzraj&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=parthzraj&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
-<h3>🌑 MOONS — FEATURED PROJECTS</h3>
+### Up close · most-committed projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/MOON_01-Advance_Java_Class-101827?style=for-the-badge&amp;labelColor=101827" />
-      <h3>Advance-Java-Class</h3>
-      <p>Collection of Advance Java projects and learning resources.</p>
-      <a href="https://github.com/parthzraj/Advance-Java-Class"><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java"/></a>
-      <a href="https://github.com/parthzraj/Advance-Java-Class"><img src="https://img.shields.io/github/stars/parthzraj/Advance-Java-Class?style=flat-square&amp;color=yellow" alt="Stars"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/MOON_02-DSA_Project-101827?style=for-the-badge&amp;labelColor=101827" />
-      <h3>DSAproject</h3>
-      <p>A project in progress.</p>
-      <a href="https://github.com/parthzraj/DSAproject"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/></a>
-      <a href="https://github.com/parthzraj/DSAproject"><img src="https://img.shields.io/github/stars/parthzraj/DSAproject?style=flat-square&amp;color=yellow" alt="Stars"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/MOON_03-Management-101827?style=for-the-badge&amp;labelColor=101827" />
-      <h3>Management</h3>
-      <p>Notes and management-related projects.</p>
-      <a href="https://github.com/parthzraj/Management"><img src="https://img.shields.io/badge/Management-64748B?style=flat-square" alt="Management"/></a>
-      <a href="https://github.com/parthzraj/Management"><img src="https://img.shields.io/github/stars/parthzraj/Management?style=flat-square&amp;color=yellow" alt="Stars"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/MOON_04-JanSevak-101827?style=for-the-badge&amp;labelColor=101827" />
-      <h3>JanSevak</h3>
-      <p>An AI-powered civic engagement platform connecting citizens, NGOs, and public services.</p>
-      <a href="https://github.com/parthzraj/JanSevak"><img src="https://img.shields.io/badge/AI-8B5CF6?style=flat-square" alt="AI"/></a>
-      <a href="https://github.com/parthzraj/JanSevak"><img src="https://img.shields.io/github/stars/parthzraj/JanSevak?style=flat-square&amp;color=yellow" alt="Stars"/></a>
-    </td>
-  </tr>
-</table>
+<!--TOP:START-->
+<a href="https://github.com/parthzraj/learn-python"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-0-light.svg"/><img src="assets/project-0-dark.svg" width="49%" alt="learn-python: 82 commits"/></picture></a>
+<a href="https://github.com/parthzraj/Assembly-Language-Programming"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.svg"/><img src="assets/project-1-dark.svg" width="49%" alt="Assembly-Language-Programming: 60 commits"/></picture></a>
+<a href="https://github.com/parthzraj/Management"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-2-light.svg"/><img src="assets/project-2-dark.svg" width="49%" alt="Management: 15 commits"/></picture></a>
+<a href="https://github.com/parthzraj/PDF-Image-Extractor"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg"/><img src="assets/project-3-dark.svg" width="49%" alt="PDF-Image-Extractor: 4 commits"/></picture></a>
+<!--TOP:END-->
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=parthzraj&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=parthzraj&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-<h3>🪐 PLANETS — TECHNOLOGIES</h3>
-<p align="center">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parthzraj&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=080D19&amp;title_color=F5C451&amp;text_color=FFFFFF&amp;langs_count=8" alt="Most used languages"/>
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,ts,c,cpp,git,github&amp;theme=dark" alt="Technology icons"/>
-</p>
-
----
-
-<h3>🌌 GIT LOG — CONTRIBUTION ACTIVITY</h3>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=parthzraj&amp;bg_color=080D19&amp;color=8B9BB4&amp;line=4169E1&amp;point=F5C451&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20Activity" alt="Contribution activity graph"/>
-</p>
-
----
-
-<h3>☄️ CONTRIBUTION STREAK</h3>
-<p align="center">
-  <img width="100%" src="https://streak-stats.demolab.com?user=parthzraj&amp;theme=transparent&amp;hide_border=true&amp;background=080D19&amp;ring=F5C451&amp;fire=F5C451&amp;currStreakLabel=FFFFFF&amp;sideLabels=8B9BB4&amp;dates=64748B&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF" alt="GitHub contribution streak"/>
-</p>
-
----
-
-<h3>🐍 THE COSMIC JOURNEY</h3>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthzraj/parthzraj/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/parthzraj/parthzraj/output/github-contribution-grid-snake.svg"/>
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/parthzraj/parthzraj/output/github-contribution-grid-snake.svg" width="100%"/>
-  </picture>
-</p>
-
----
-
-<p align="center">
-  <a href="https://github.com/parthzraj"><img src="https://img.shields.io/badge/GitHub-parthzraj-101827?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile"/></a>
-</p>
-<p align="center"><sub>Solar System · planets are languages, comets are recent pushes · made with ☀️</sub></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:080D19,50:172554,100:080D19&amp;height=100&amp;section=footer" alt="Cosmic footer" width="100%"/></p>
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=parthzraj">GitSkins</a></sub>

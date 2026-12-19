@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="160" viewBox="0 0 392 160" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<defs>
+  <pattern id="gridc1" width="36" height="36" patternUnits="userSpaceOnUse">
+    <path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="gbc1"><stop offset="0" stop-color="#2f6bd6" stop-opacity=".28"/><stop offset="1" stop-color="#2f6bd6" stop-opacity="0"/></radialGradient>
+  <radialGradient id="ggc1"><stop offset="0" stop-color="#1f9d55" stop-opacity=".18"/><stop offset="1" stop-color="#1f9d55" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gpc1"><stop offset="0" stop-color="#8b3fd1" stop-opacity=".22"/><stop offset="1" stop-color="#8b3fd1" stop-opacity="0"/></radialGradient>
+  <clipPath id="clipc1"><rect x="1" y="1" width="390" height="158" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clipc1)">
+  <rect width="392" height="160" fill="#0b0f14"/>
+  <circle cx="58.8" cy="0" r="144" fill="url(#gbc1)"/>
+       <circle cx="333.2" cy="88" r="128" fill="url(#ggc1)"/>
+       <circle cx="235.2" cy="160" r="112" fill="url(#gpc1)"/>
+  <rect width="392" height="160" fill="url(#gridc1)"/>
+</g>
+<rect x="1" y="1" width="390" height="158" rx="18" fill="none" stroke="#2b5a9c" stroke-opacity=".7" stroke-width="1.5"/>
+
+  <text x="24" y="38" font-size="12" font-weight="700" fill="#8a96a8" letter-spacing="1">#2 · TOP PROJECT</text>
+  <text x="24" y="66" font-size="21" font-weight="800" fill="#e8eef7">Assembly-Language-Program…</text>
+  <text x="24" y="90" font-size="13" fill="#8a96a8">A collection of 8085 Assembly Language</text><text x="24" y="108" font-size="13" fill="#8a96a8">programs covering fundamental concep…</text>
+  <circle cx="30" cy="138" r="5" fill="#8a96a8"/>
+  <text x="42" y="142" font-size="12" font-weight="600" fill="#e8eef7">—</text>
+  <text x="150" y="142" font-size="12" font-weight="700" fill="#22d3ee">60 commits</text>
+  <text x="268" y="142" font-size="12" font-weight="700" fill="#5aa9ff">★ 0</text>
+</svg>
