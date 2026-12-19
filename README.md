@@ -25,4 +25,4 @@
 
 <a href="https://github.com/parthzraj">GitHub</a>
 
-<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+
