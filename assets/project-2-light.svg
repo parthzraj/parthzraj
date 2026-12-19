@@ -16,10 +16,10 @@
 <rect x="1" y="1" width="390" height="158" rx="18" fill="none" stroke="#cdbf9e" stroke-opacity=".7" stroke-width="1.5"/>
 
   <text x="24" y="38" font-size="12" font-weight="700" fill="#7b7463" letter-spacing="1">#3 · TOP PROJECT</text>
-  <text x="24" y="66" font-size="21" font-weight="800" fill="#2a2823">Management</text>
-  <text x="24" y="90" font-size="13" fill="#7b7463">Notes of Management</text>
-  <circle cx="30" cy="138" r="5" fill="#7b7463"/>
-  <text x="42" y="142" font-size="12" font-weight="600" fill="#2a2823">—</text>
-  <text x="150" y="142" font-size="12" font-weight="700" fill="#0891b2">15 commits</text>
+  <text x="24" y="66" font-size="21" font-weight="800" fill="#2a2823">PPS-Lab</text>
+  <text x="24" y="90" font-size="13" fill="#7b7463">PPS-Lab Questions</text>
+  <circle cx="30" cy="138" r="5" fill="#3572a5"/>
+  <text x="42" y="142" font-size="12" font-weight="600" fill="#2a2823">Python</text>
+  <text x="150" y="142" font-size="12" font-weight="700" fill="#0891b2">39 commits</text>
   <text x="268" y="142" font-size="12" font-weight="700" fill="#2563eb">★ 0</text>
 </svg>

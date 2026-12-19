@@ -17,8 +17,8 @@
 <!--TOP:START-->
 <a href="https://github.com/parthzraj/learn-python"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-0-light.svg"/><img src="assets/project-0-dark.svg" width="49%" alt="learn-python: 82 commits"/></picture></a>
 <a href="https://github.com/parthzraj/Assembly-Language-Programming"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.svg"/><img src="assets/project-1-dark.svg" width="49%" alt="Assembly-Language-Programming: 60 commits"/></picture></a>
-<a href="https://github.com/parthzraj/Management"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-2-light.svg"/><img src="assets/project-2-dark.svg" width="49%" alt="Management: 15 commits"/></picture></a>
-<a href="https://github.com/parthzraj/PDF-Image-Extractor"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg"/><img src="assets/project-3-dark.svg" width="49%" alt="PDF-Image-Extractor: 4 commits"/></picture></a>
+<a href="https://github.com/parthzraj/PPS-Lab"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-2-light.svg"/><img src="assets/project-2-dark.svg" width="49%" alt="PPS-Lab: 39 commits"/></picture></a>
+<a href="https://github.com/parthzraj/DSA-Lab"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg"/><img src="assets/project-3-dark.svg" width="49%" alt="DSA-Lab: 37 commits"/></picture></a>
 <!--TOP:END-->
 
 <picture>
