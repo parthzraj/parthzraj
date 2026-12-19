@@ -15,8 +15,8 @@
 
 <br />
 
-<a href="https://github.com/parthzraj/learn-python"><img src="assets/project-0.svg" width="49%" alt="learn-python (82 public commits): Python learning & practice repository" /></a> <a href="https://github.com/parthzraj/Assembly-Language-Programming"><img src="assets/project-1.svg" width="49%" alt="Assembly-Language-Programming (60 public commits): Assembly language programs and coursework" /></a>
-<a href="https://github.com/parthzraj/JanSevak"><img src="assets/project-2.svg" width="49%" alt="JanSevak (59 public commits): PrajaPulse — AI-powered civic engagement platform connecting citizens, NGOs, and government" /></a> <a href="https://github.com/parthzraj/PPS-Lab"><img src="assets/project-3.svg" width="49%" alt="PPS-Lab (39 public commits): Programming for Problem Solving lab exercises" /></a>
+<a href="https://github.com/parthzraj/learn-python"><img src="assets/project-0.svg" width="49%" alt="learn-python (82 public commits): learn-python" /></a> <a href="https://github.com/parthzraj/Assembly-Language-Programming"><img src="assets/project-1.svg" width="49%" alt="Assembly-Language-Programming (60 public commits): A collection of 8085 Assembly Language programs covering fundamental concepts, instructions, addressing modes, and practical programming examples." /></a>
+<a href="https://github.com/parthzraj/JanSevak"><img src="assets/project-2.svg" width="49%" alt="JanSevak (59 public commits): PrajaPulse is an AI-powered civic engagement platform connecting citizens, NGOs, and government to resolve local issues. With smart reporting, community rewards, predictive analytics, NGO collaboration, and accountability tracking, it transforms civic participation into measurable impact." /></a> <a href="https://github.com/parthzraj/PPS-Lab"><img src="assets/project-3.svg" width="49%" alt="PPS-Lab (39 public commits): PPS-Lab Questions" /></a>
 
 <br />
 
